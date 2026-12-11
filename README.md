@@ -1,10 +1,8 @@
-# Automated Car Wash Controller Simulator
+# Automated Car Wash Controller (LabVIEW)
 
-A responsive embedded control system simulator for an automated car wash, engineered utilizing LabVIEW's state-machine architecture.
+Embedded control system simulation for an automated car wash built in NI LabVIEW for the System Programming and Computer Control module.
 
-## Features
-* Optimized hardware resource logic and latency configurations.
-* Maintains front-panel UI responses under 100 milliseconds.
-* Simulates physical system interactions through finite state machines.
-
-*Academic Project - Year 2*
+## Contents
+- `Main VI.vi` — Main LabVIEW Virtual Instrument controller.
+- `TIMEGLOBAL.vi`, `washing machine server side.vi`, `Untitled 2.vi` — Supporting VIs for timing and server-side control.
+- `CarWash-master/` — Additional LabVIEW project files.
