@@ -1,20 +1,17 @@
 # Automated Car Wash Controller (NI LabVIEW)
 
-An embedded control system simulator for an automated car wash built in NI LabVIEW, featuring queue-based state handling, global timing synchronization, and a server-side monitoring interface.
+An embedded control system simulator for an automated car wash built in NI LabVIEW using a Queued Message Handler (QMH) architecture, global timing synchronization, and a server-side monitoring interface.
+
+## Key Virtual Instruments
+- **Primary Controllers (`src/main/`):** `Main VI.vi`, `TIMEGLOBAL.vi` (global timing state), and `washing machine server side.vi` (server-side control).
+- **Car Wash Application (`src/car_wash_app/`):** `Car Wash.vi` (main UI & wash sequence), `Init UI.vi`, `Update Controls.vi`, `Count true in array.vi`, and `Get Washing Cluster Array.vi`.
+- **Queue Engine (`src/car_wash_app/SupportVIs/Queues/`):** `Initialize Queues.vi`, `Initialize MHL Queue.vi`, `Initialize Washing Queue.vi`, `Enqueue.vi`, and `Dequeue.vi`.
 
 ## Repository Structure
 ``text
 ├── src/
 │   ├── main/
-│   │   ├── Main VI.vi                    # Primary controller Virtual Instrument
-│   │   ├── TIMEGLOBAL.vi                 # Global timing synchronization VI
-│   │   ├── washing machine server side.vi # Server-side control interface
-│   │   └── Untitled 2.vi
 │   └── car_wash_app/
-│       ├── Car Wash.vi                   # Main car wash UI & state machine
-│       ├── Init UI.vi / Update Controls.vi
-│       ├── Count true in array.vi / Get Washing Cluster Array.vi
-│       └── SupportVIs/Queues/            # MHL & washing queue helpers
 ├── docs/
 │   └── project_report.pdf
 └── README.md
